@@ -5221,4 +5221,10 @@ body {
   border-radius: 16px;
   box-shadow: 0 6px 18px rgba(0, 81, 147, 0.15);
 }
+.ww-contactnote {
+  margin: 14px 0 0;
+  font-weight: 600;
+  font-size: 15px;
+  color: #eaf5ee;
+}
 /*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/

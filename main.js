@@ -12640,6 +12640,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ],
       ctaBody: "\u0644\u062A\u0641\u0627\u0635\u064A\u0644 \u0627\u0644\u0645\u062A\u0627\u0628\u0639\u0629 \u0623\u0648\u0646\u0644\u0627\u064A\u0646 \u0648\u0627\u0644\u062D\u062C\u0632\u060C \u0643\u0644\u0645\u0646\u0627 \u0639\u0644\u0649 \u0648\u0627\u062A\u0633\u0627\u0628. \u062F\u0648\u0633 \u0627\u0644\u0632\u0631\u0627\u0631 \u0648\u0627\u0628\u0639\u062A \u0631\u0633\u0627\u0644\u062A\u0643.",
       bookingButton: "\u0627\u062D\u062C\u0632 \u0639\u0644\u0649 \u0648\u0627\u062A\u0633\u0627\u0628",
+      contactNote: "\u0627\u0643\u062A\u0628 \u0644\u0644\u062D\u062C\u0632 \u0648\u0627\u0644\u0627\u0633\u062A\u0641\u0633\u0627\u0631 \u064A\u0645\u0643\u0646\u0643 \u0627\u0644\u062A\u0648\u0627\u0635\u0644 \u0648\u0627\u062A\u0633\u0627\u0628",
       fbButton: "\u062A\u0627\u0628\u0639\u0646\u0627 \u0639\u0644\u0649 \u0641\u064A\u0633\u0628\u0648\u0643",
       closing: "Wellness Wonders - \u0645\u062A\u0627\u0628\u0639\u0629 \u062A\u063A\u0630\u064A\u0629 \u0648\u0646\u0645\u0637 \u062D\u064A\u0627\u0629 \u0623\u0648\u0646\u0644\u0627\u064A\u0646 \u0645\u0639 \u062F. \u0648\u0633\u064A\u0645 \u0633\u064A\u062F."
     },
@@ -12671,6 +12672,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ],
       ctaBody: "For online follow-up details and booking, message us on WhatsApp. Tap the button and send your message.",
       bookingButton: "Book on WhatsApp",
+      contactNote: "For booking and questions, write to us on WhatsApp.",
       fbButton: "Follow on Facebook",
       closing: "Wellness Wonders - online nutrition and lifestyle follow-up with Dr. Waseem Sayed."
     }
@@ -12731,7 +12733,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "ww-btnrow", children: [
             /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Eo, { href: WHATSAPP, variant: "secondary", pill: true, children: t.bookingButton }),
             /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Eo, { href: FACEBOOK, variant: "secondary", pill: true, children: t.fbButton })
-          ] })
+          ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "ww-contactnote", children: t.contactNote })
         ] }),
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Jo, { children: t.closing }),
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("a", { className: "ww-fab", href: WHATSAPP, target: "_blank", rel: "noreferrer", "aria-label": t.bookingButton, children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("svg", { viewBox: "0 0 24 24", width: "30", height: "30", fill: "#fff", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.4 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.4-.3z" }) }) })
