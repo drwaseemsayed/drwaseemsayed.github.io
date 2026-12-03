@@ -35,7 +35,7 @@
  });
  const assetURL = value => {
    const url = new URL(value, configuration.host + '/');
-   if (url.origin === configuration.host && lease) url.searchParams.set('lease', lease);
+   if (url.origin === configuration.host) url.searchParams.set('lease', lease);
    return url.href;
  };
  // A link to one of the File's own files (an imported PDF, a copied public/ file) rather than a route; the gateway lists them, since a route can have a dot too, such as /day/11.05.
