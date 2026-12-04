@@ -12583,6 +12583,13 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   var FACEBOOK = "https://www.facebook.com/Dr.WaseemSayed";
   var CONDITIONS = [
     {
+      arCat: "\u0645\u0627 \u0628\u0639\u062F \u0627\u0644\u062A\u0643\u0645\u064A\u0645",
+      enCat: "After bariatric surgery",
+      items: [
+        { arName: "\u0645\u062A\u0627\u0628\u0639\u0629 \u062D\u0627\u0644\u0627\u062A \u0645\u0627 \u0628\u0639\u062F \u0627\u0644\u062A\u0643\u0645\u064A\u0645", arDetail: "\u0645\u062A\u0627\u0628\u0639\u0629 \u062A\u063A\u0630\u064A\u0629 \u0648\u0646\u0645\u0637 \u062D\u064A\u0627\u0629 \u0628\u0639\u062F \u0639\u0645\u0644\u064A\u0629 \u0627\u0644\u062A\u0643\u0645\u064A\u0645\u060C \u0628\u0627\u0644\u062A\u0643\u0627\u0645\u0644 \u0645\u0639 \u062E\u0637\u0629 \u0641\u0631\u064A\u0642\u0643 \u0627\u0644\u0637\u0628\u064A \u0648\u0645\u062A\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u062D\u0627\u0644\u064A\u0644 \u0627\u0644\u062F\u0648\u0631\u064A\u0629.", enName: "Post-sleeve (bariatric) follow-up", enDetail: "Nutrition and lifestyle follow-up after sleeve surgery, alongside your medical team\u2019s plan and periodic lab checks." }
+      ]
+    },
+    {
       arCat: "\u0627\u0644\u0648\u0632\u0646 \u0648\u0627\u0644\u0623\u064A\u0636",
       enCat: "Weight and metabolism",
       items: [
