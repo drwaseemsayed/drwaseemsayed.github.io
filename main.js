@@ -12493,6 +12493,18 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   // src/photos/followup-chat-6-poster.jpg
   var followup_chat_6_poster_default = "./assets/CJ4ASIHI.jpg";
 
+  // src/photos/lipedema-video.mp4
+  var lipedema_video_default = "./assets/5FSHQFGY.mp4";
+
+  // src/photos/lipedema-video-poster.jpg
+  var lipedema_video_poster_default = "./assets/KHRTYTMI.jpg";
+
+  // src/photos/followup-chat-7.mp4
+  var followup_chat_7_default = "./assets/FI2RXD4N.mp4";
+
+  // src/photos/followup-chat-7-poster.jpg
+  var followup_chat_7_poster_default = "./assets/XFL4OLSC.jpg";
+
   // src/photos/results-1.jpg
   var results_1_default = "./assets/SW7Z4KCI.jpg";
 
@@ -12574,7 +12586,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     { src: followup_chat_4_default, poster: followup_chat_4_poster_default, arCaption: "\u0643\u0644\u0645\u0627\u062A \u0634\u0643\u0631 \u0645\u0646 \u0625\u062D\u062F\u0649 \u0627\u0644\u062D\u0627\u0644\u0627\u062A \u0628\u0639\u062F \u0627\u0644\u0645\u062A\u0627\u0628\u0639\u0629.", enCaption: "Thank-you messages from a case after follow-up." },
     { src: transform_1_default, poster: transform_1_poster_default, arCaption: "\u062D\u0627\u0644\u0629 \u0634\u0627\u0631\u0643\u062A \u0635\u0648\u0631\u062A\u0647\u0627 \u0642\u0628\u0644 \u0648\u0628\u0639\u062F \u0641\u062A\u0631\u0629 \u0627\u0644\u0645\u062A\u0627\u0628\u0639\u0629.", enCaption: "A case shared her photos before and after her follow-up period." },
     { src: followup_chat_5_default, poster: followup_chat_5_poster_default, arCaption: "\u0631\u0633\u0627\u0644\u0629 \u0635\u0648\u062A\u064A\u0629 \u0645\u0646 \u0625\u062D\u062F\u0649 \u0627\u0644\u062D\u0627\u0644\u0627\u062A \u0639\u0646 \u062A\u062C\u0631\u0628\u062A\u0647\u0627 \u0645\u0639 \u0627\u0644\u0645\u062A\u0627\u0628\u0639\u0629.", enCaption: "A voice message from a case about her follow-up experience." },
-    { src: followup_chat_6_default, poster: followup_chat_6_poster_default, arCaption: "\u0631\u0633\u0627\u0644\u0629 \u0635\u0648\u062A\u064A\u0629 \u0645\u0646 \u062D\u0627\u0644\u0629 \u0639\u0646 \u0646\u0632\u0648\u0644 \u0648\u0632\u0646\u0647\u0627 \u0645\u0639 \u0627\u0644\u0645\u062A\u0627\u0628\u0639\u0629.", enCaption: "A voice message from a case about her weight journey with follow-up." }
+    { src: followup_chat_6_default, poster: followup_chat_6_poster_default, arCaption: "\u0631\u0633\u0627\u0644\u0629 \u0635\u0648\u062A\u064A\u0629 \u0645\u0646 \u062D\u0627\u0644\u0629 \u0639\u0646 \u0646\u0632\u0648\u0644 \u0648\u0632\u0646\u0647\u0627 \u0645\u0639 \u0627\u0644\u0645\u062A\u0627\u0628\u0639\u0629.", enCaption: "A voice message from a case about her weight journey with follow-up." },
+    { src: lipedema_video_default, poster: lipedema_video_poster_default, arCaption: "\u0641\u064A\u062F\u064A\u0648 \u062A\u0648\u0639\u0648\u064A \u0639\u0646 \u0627\u0644\u0644\u064A\u0628\u064A\u062F\u064A\u0645\u0627: \u0645\u0627 \u0647\u064A\u060C \u0623\u0639\u0631\u0627\u0636\u0647\u0627 \u0648\u0645\u0631\u0627\u062D\u0644\u0647\u0627.", enCaption: "An awareness video about lipedema: what it is, its symptoms and stages." },
+    { src: followup_chat_7_default, poster: followup_chat_7_poster_default, arCaption: "\u0645\u0646 \u0645\u062D\u0627\u062F\u062B\u0629 \u0627\u0644\u0645\u062A\u0627\u0628\u0639\u0629: \u0631\u0633\u0627\u0626\u0644 \u0635\u0648\u062A\u064A\u0629 \u0648\u0646\u0635\u064A\u0629 \u0645\u0646 \u0625\u062D\u062F\u0649 \u0627\u0644\u062D\u0627\u0644\u0627\u062A (\u0627\u0644\u0627\u0633\u0645 \u0648\u0627\u0644\u0635\u0648\u0631\u0629 \u0627\u0644\u0634\u062E\u0635\u064A\u0629 \u0645\u062E\u0641\u064A\u0627\u0646).", enCaption: "From a follow-up chat: voice and text messages from a case (name and profile photo hidden)." }
   ];
   var RESULTS = [
     { src: results_1_default, arCaption: "\u0628\u062F\u0627\u064A\u0629 \u0627\u0644\u062A\u062D\u062F\u064A \u0648\u0628\u0639\u062F \u0623\u0648\u0644 \u0634\u0647\u0631 \u0645\u0646 \u0627\u0644\u0645\u062A\u0627\u0628\u0639\u0629.", enCaption: "The start of the challenge and after the first month of follow-up." }
